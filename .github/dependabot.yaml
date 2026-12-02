@@ -25,6 +25,10 @@ updates:
         exclude-patterns:
           - typescript
     ignore:
+      # astro check can't take TypeScript 7 yet (see the group note above).
+      - dependency-name: typescript
+        versions:
+          - ">=7"
       # @types/node follows the Node major pinned in .nvmrc (24).
       - dependency-name: "@types/node"
         update-types:
